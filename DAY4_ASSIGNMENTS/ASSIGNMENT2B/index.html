@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>College Admission | Sunbeam Infotech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="home">
+        <div class="brand">
+            <span class="logo" aria-hidden="true">S</span>
+            <div>Sunbeam Infotech
+                <small>Empowering Careers Through Technology</small>
+            </div>
+        </div>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#admission">Admission</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <h1>Welcome to Sunbeam Infotech</h1>
+            <p>Build your future with quality education, expert faculty, industry-oriented training and excellent career opportunities.</p>
+            <a class="apply" href="#admission">Apply for Admission</a>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses</h2>
+            <p>Explore our professional training programs and career-oriented courses.</p>
+            <div class="cards">
+                <article>
+                    <span aria-hidden="true">🤖</span>
+                    <h3>Artificial Intelligence &amp; Machine Learning</h3>
+                    <p>Build a prediction model in Python, train it on real data and measure how well it performs on new examples.</p>
+                </article>
+                <article>
+                    <span aria-hidden="true">💻</span>
+                    <h3>Full Stack Web Development</h3>
+                    <p>Create a responsive website with React, build an API with Node.js and store data in MongoDB.</p>
+                </article>
+                <article>
+                    <span aria-hidden="true">📊</span>
+                    <h3>Data Analytics</h3>
+                    <p>Use SQL to explore sales data and Power BI to build an interactive dashboard that highlights monthly trends.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="admission">
+            <h2>Admission Enquiry</h2>
+            <p>Fill out the form below to enquire about admissions.</p>
+            <!-- Unnamed controls keep personal details out of the URL in this offline demo. -->
+            <form action="#validated">
+                <label for="name">Full Name</label>
+                <input id="name" autocomplete="name" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" autocomplete="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" autocomplete="tel" placeholder="Enter your phone number"
+                       pattern="[+]?[0-9 ]{7,18}" title="Enter digits with optional spaces and a leading plus sign." required>
+
+                <label for="course">Select Course</label>
+                <select id="course" required>
+                    <option value="">-- Select a Course --</option>
+                    <option>Artificial Intelligence &amp; Machine Learning</option>
+                    <option>Full Stack Web Development</option>
+                    <option>Data Analytics</option>
+                </select>
+
+                <label for="address">Address</label>
+                <textarea id="address" autocomplete="street-address" placeholder="Enter your address" required></textarea>
+
+                <button type="submit">Submit Enquiry</button>
+                <p id="validated">Form validated. This demo does not send enquiries. <a href="#admission">Close</a></p>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Sunbeam Infotech</h2>
+        <address>
+            Address: Pune, Maharashtra, India<br>
+            Email: <a href="mailto:info@sunbeaminfo.in">info@sunbeaminfo.in</a><br>
+            Phone: <a href="tel:+912024403096">+91 20 2440 3096</a>
+        </address>
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
